@@ -1,0 +1,27 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+DerivedData/
+*.xcresult/
+xcuserdata/
+*.xcuserstate
+*.ipa
+*.mobileprovision
+*.p12
+
+# Per-build internal service credentials; never commit.
+*.private.json
+
+# Local credentials, builds and handoff packages
+*.pem
+*.key
+*.p8
+*.local.xcconfig
+*.zip
+build/
+work/
